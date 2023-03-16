@@ -1,0 +1,1 @@
+The presented work was sponsored by the European Union's Horizon 2020 research and innovation FET Open programme under grant agreement No.964492 project "RoboRoyale".
